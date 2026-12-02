@@ -389,11 +389,10 @@ stargazer(lm_1, lm_2,lm_3, lm_4,
           type = "text",
           column.labels = c("Total Effect", 
                             "Direct Effect", 
-                            "Total Effect -V",
-                            "Direct Biased",
+                            "Direct Effect -V",
                             "Direct Biased"),
           add.lines = list(
-            c("Spec details:", "Unbiased", "Unbiased",  "V unobs.total", "V unobs. direct", "+ Poor_Nbhd = 1")
+            c("Spec details:", "Unbiased", "Unbiased",  "V unobs.total", "V unobs. direct")
           ),
           dep.var.caption = "Dependent variable: High School Grad Probability",
           omit.stat = c("f", "ser", "adj.rsq")) 

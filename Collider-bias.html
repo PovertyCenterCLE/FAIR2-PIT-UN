@@ -13,7 +13,7 @@
 
 <title>PIT-IDS: Collider Bias</title>
 
-<script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
+<script src="site_libs/header-attrs-2.32/header-attrs.js"></script>
 <script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <link href="site_libs/bootstrap-3.3.5/css/cosmo.min.css" rel="stylesheet" />
@@ -35,10 +35,10 @@
 <script src="site_libs/react-18.2.0/react.min.js"></script>
 <script src="site_libs/react-18.2.0/react-dom.min.js"></script>
 <script src="site_libs/reactwidget-2.0.0/react-tools.js"></script>
-<link href="site_libs/htmltools-fill-0.5.8.1/fill.css" rel="stylesheet" />
+<link href="site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet" />
 <script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
-<link href="site_libs/reactable-0.4.4/reactable.css" rel="stylesheet" />
-<script src="site_libs/reactable-binding-0.4.4/reactable.js"></script>
+<link href="site_libs/reactable-0.4.5/reactable.css" rel="stylesheet" />
+<script src="site_libs/reactable-binding-0.4.5/reactable.js"></script>
 <link href="site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet" />
 <link href="site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet" />
 <!-- Google tag (gtag.js) -->
@@ -449,7 +449,7 @@ graduation</strong>,</li>
 neighborhood</strong>.</li>
 </ul>
 <p><br></p>
-<p><img src="dag1.png" width="80%" height="80%" style="display: block; margin: auto;" /></p>
+<p><img src="dag1.png" alt="" width="80%" height="80%" style="display: block; margin: auto;" /></p>
 <p><br></p>
 <p><em>Questions:</em></p>
 <ol style="list-style-type: decimal">
@@ -486,7 +486,7 @@ difficult to observe, and thus difficult to identify in data, which we
 note using a dotted contour.</p>
 <p>The updated DAG looks like this:</p>
 <p><br></p>
-<p><img src="dag2.png" width="80%" height="80%" style="display: block; margin: auto;" /></p>
+<p><img src="dag2.png" alt="" width="80%" height="80%" style="display: block; margin: auto;" /></p>
 <p><br></p>
 <p>Now, let’s say our data was restricted to a school district where the
 majority of students face poverty. In other words, if, in our data,
@@ -499,7 +499,7 @@ neighborhood</strong> (a collider), which opens up a non-causal pathway
 between <strong>marginalization</strong> and <strong>high school
 graduation</strong>.</p>
 <p>The updated DAG looks like this: <br>
-<img src="dag3.png" width="80%" height="80%" style="display: block; margin: auto;" /></p>
+<img src="dag3.png" alt="" width="80%" height="80%" style="display: block; margin: auto;" /></p>
 <p><br></p>
 <p>How does selection on a collider bias our estimates on the causal
 effect of discrimination on high school graduation?</p>
@@ -731,33 +731,33 @@ collider bias is present.</p>
 data from all students in a school district), our estimates may carry
 bias.</p>
 <pre><code>## 
-## ==========================================================================
-##                      Dependent variable: High School Grad Probability     
-##                 ----------------------------------------------------------
-##                                           HSG_01                          
-##                 Total Effect Direct Effect Total Effect -V  Direct Biased 
-##                     (1)           (2)            (3)             (4)      
-## --------------------------------------------------------------------------
-## Marginalization  -0.153***     -0.128***      -0.099***       -0.091***   
-##                   (0.001)       (0.001)        (0.001)         (0.004)    
-##                                                                           
-## Poor_Nbhd                      -0.202***      -0.418***                   
-##                                 (0.002)        (0.002)                    
-##                                                                           
-## Vulnerabilities                -0.114***                                  
-##                                 (0.001)                                   
-##                                                                           
-## Constant          0.808***     0.822***       0.837***        0.413***    
-##                   (0.001)       (0.001)        (0.001)         (0.003)    
-##                                                                           
-## --------------------------------------------------------------------------
-## Spec details:     Unbiased     Unbiased     V unobs.total  V unobs. direct
-## Observations      100,000       100,000        100,000         11,407     
-## R2                 0.099         0.576          0.417           0.044     
-## ==========================================================================
-## Note:                                          *p&lt;0.1; **p&lt;0.05; ***p&lt;0.01</code></pre>
+## ===========================================================================
+##                      Dependent variable: High School Grad Probability      
+##                 -----------------------------------------------------------
+##                                           HSG_01                           
+##                 Total Effect Direct Effect Direct Effect -V  Direct Biased 
+##                     (1)           (2)            (3)              (4)      
+## ---------------------------------------------------------------------------
+## Marginalization  -0.153***     -0.128***      -0.099***        -0.091***   
+##                   (0.001)       (0.001)        (0.001)          (0.004)    
+##                                                                            
+## Poor_Nbhd                      -0.202***      -0.418***                    
+##                                 (0.002)        (0.002)                     
+##                                                                            
+## Vulnerabilities                -0.114***                                   
+##                                 (0.001)                                    
+##                                                                            
+## Constant          0.808***     0.822***        0.837***        0.413***    
+##                   (0.001)       (0.001)        (0.001)          (0.003)    
+##                                                                            
+## ---------------------------------------------------------------------------
+## Spec details:     Unbiased     Unbiased     V unobs.total   V unobs. direct
+## Observations      100,000       100,000        100,000          11,407     
+## R2                 0.099         0.576          0.417            0.044     
+## ===========================================================================
+## Note:                                           *p&lt;0.1; **p&lt;0.05; ***p&lt;0.01</code></pre>
 <p><br> <br></p>
-<p><img src="Collider-bias_files/figure-html/plot1-1.png" width="672" /></p>
+<p><img src="Collider-bias_files/figure-html/plot1-1.png" alt="" width="672" /></p>
 <p><br></p>
 <p><br></p>
 </div>
@@ -780,7 +780,7 @@ impact on social policy. <a
 href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6452862/"
 class="uri">https://pmc.ncbi.nlm.nih.gov/articles/PMC6452862/</a></p>
 <p><br> <br></p>
-<p>Last updated on 12 November, 2026</p>
+<p>Last updated on 02 December, 2026</p>
 </div>
 </div>
 
